@@ -1,7 +1,7 @@
-## 1. Diferencia entre IP pública e IP privada.
-## 2. ¿Que es FQDN?
-## 3. Enumerar servicios de servidores (ej. Web)
-## 4. ¿Que es un servidor y un cliente?
+## 1. [Diferencia entre IP pública e IP privada.]()
+## 2. [¿Que es FQDN?.]()
+## 3. [Enumerar servicios de servidores.]() 
+## 4. [¿Que es un servidor y un cliente?.]()
 
 
 ### 1. Diferencia entre IP pública e IP privada.
@@ -17,7 +17,7 @@ Cuándo se crea una red de trabajo local (LAN, Local Area Network) en la que se 
 
 La longitud máxima permitida para un FQDN es 255 caracteres (bytes), con una restricción adicional a 63 bytes por etiqueta dentro de un nombre de dominio. Las etiquetas FQDN se restringen a un juego de caracteres limitado: letras A-Z de ASCII, los dígitos, y el carácter «-» , y no distinguen mayúsculas de minúsculas. En 2004 se añadieron algunos caracteres como «ä, ö, ü, é, à, è...» como caracteres permitidos para las etiquetas.
 
-###3. Enumerar servicios de servidores (ej. Web)
+###3. Enumerar servicios de servidores 
 
 1. SERVIDOR DE ARCHIVOS
 2. SERVIDOR DE IMPRESION
