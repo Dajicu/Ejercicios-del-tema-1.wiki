@@ -5,7 +5,8 @@
 
 -------------
 
-### 1. Diferencia entre IP pública e IP privada.
+
+###1. Diferencia entre IP pública e IP privada.
 
 **Las direcciones IP públicas** son aquellas que permiten que cada dispositivo conectado a una red pueda ser identificado. Cuándo un dispositivo se conecta a internet se le asigna una dirección IP de las que disponga su proveedor de acceso (ISP, Internet Service Provider). Cuándo esta persona escribe el nombre de un dominio en el navegador, este nombre es convertido en la dirección IP del servidor dónde está alojada la web con ese nombre (un servidor no es más que un ordenador conectado a internet que aloja las páginas web y las envía a los usuarios que las solicitan). La dirección IP del servidor es una dirección IP pública y el servidor utiliza la dirección IP pública del usuario para saber dónde enviar la información de vuelta.
 
