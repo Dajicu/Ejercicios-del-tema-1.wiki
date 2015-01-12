@@ -32,3 +32,11 @@ La longitud máxima permitida para un FQDN es 255 caracteres (bytes), con una re
 11. WINS• Los servidores de Servicio de nombres Internet de Windows (WINS) asignan dinámicamente direcciones IP a nombres de equipo (nombres NetBIOS). Esto permite a los usuarios tener acceso a los recursos a través del nombre del equipo en lugar de a través de la dirección IP. Si desea que el equipo realice un seguimiento de los nombres y direcciones IP de otros equipos de la red, configúrelo como un servidor WINS.• http://technet.microsoft.com/es-es/library/cc780091(WS.10).aspx
 
 ### 4. ¿Que es un servidor y un cliente?
+
+**Cliente**
+
+El cliente es una aplicación informática o un ordenador que consume un servicio remoto en otro ordenador conocido como servidor, normalmente a través de una red de telecomunicaciones.
+
+**Servidor**
+
+Un servidor es una aplicación en ejecución (software) capaz de atender las peticiones de un cliente y devolverle una respuesta en concordancia. Los servidores se pueden ejecutar en cualquier tipo de computadora, incluso en computadoras dedicadas a las cuales se les conoce individualmente como "el servidor". En la mayoría de los casos una misma computadora puede proveer múltiples servicios y tener varios servidores en funcionamiento. La ventaja de montar un servidor en computadoras dedicadas es la seguridad. Por esta razón la mayoría de los servidores son procesos daemon diseñados de forma que puedan funcionar en computadoras de propósito específico.
