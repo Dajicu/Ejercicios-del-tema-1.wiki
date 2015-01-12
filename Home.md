@@ -1,6 +1,6 @@
 ## 1. [Diferencia entre IP pública e IP privada.]()
 ## 2. [¿Que es FQDN?.]()
-## 3. [Enumerar servicios de servidores.]() 
+## 3. [Enumerar servicios de servidores.](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki#3-enumerar-servicios-de-servidores-1) 
 ## 4. [¿Que es un servidor y un cliente?.]()
 
 
