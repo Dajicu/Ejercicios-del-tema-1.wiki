@@ -19,16 +19,16 @@ La longitud máxima permitida para un FQDN es 255 caracteres (bytes), con una re
 
 ###3. Enumerar servicios de servidores 
 
-1. SERVIDOR DE ARCHIVOS
-2. SERVIDOR DE IMPRESION
-3. SERVIDOR DE APLICACIONES IIS, ASP, NET
-4. SERVIDOR DE CORREO POP3, SMTP
-5. TERMINAL SERVER
-6. ACCESO REMOTO /VPN
-7. CONTROLADOR DE DOMINIO
+1. Servidor de archivos
+2. Servidor de impresión
+3. Servidor de aplicaciones IIS, ASP, NET
+4. Servidor de correo POP3, SMTP
+5. Terminal
+6. Acceso remoto /VPN
+7. Controlador de dominio
 8. DNS
 9. DHCP
-10. MULTIMEDIA Y TRANSMISION POR SECUENCIAS
+10. Multimedia y transmisión por frecuencias.
 
 ### 4. ¿Que es un servidor y un cliente?
 
