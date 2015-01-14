@@ -50,4 +50,4 @@ MAMP es el sistema análogo que corre bajo ambiente Macintosh
 
 -Requisitos versión 12: ![foto]()
 
--Requisitos versión 14: ![foto]()
+-Requisitos versión 14: ![foto](http://grabilla.com/0510e-2fe18ebb-73b4-4c9e-b7f3-0f7b41d7c71a.png)
