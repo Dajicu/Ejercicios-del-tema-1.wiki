@@ -1,7 +1,7 @@
 ### 1. [Diferencia entre IP pública e IP privada.](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Conceptos-Elementales#1-diferencia-entre-ip-p%C3%BAblica-e-ip-privada-1)
 ### 2. [¿Que es FQDN?.](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Conceptos-Elementales#2-que-es-un-fqdn)
 ### 3. [Enumerar servicios de servidores.](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Conceptos-Elementales#3-enumerar-servicios-de-servidores-1) 
-### 4. [¿Que es un servidor y un cliente?.](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki#4-que-es-un-servidor-y-un-cliente-1)
+### 4. [¿Que es un servidor y un cliente?.](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Conceptos-Elementales#4-que-es-un-servidor-y-un-cliente-1)
 
 -------------
 
