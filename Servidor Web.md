@@ -27,3 +27,18 @@ El uso de un WAMP permite servir páginas html a internet, además de poder gest
 LAMP es el sistema análogo que corre bajo ambiente Linux
 
 MAMP es el sistema análogo que corre bajo ambiente Macintosh
+
+**3. Enumera lenguajes de programación para desarrollar webs**
+
+-Python, Perl, Php, Html, Javascript, Asp, Asp.net
+
+**4. Requisitos mínimos de un ordenador para instalar Ubuntu Server, versiones 9, 10, 12, 14**
+
+-Requisitos versión 9: ![foto](http://grabilla.com/0510e-c7850b11-2038-4d61-8bcb-5f80e3e5ac14.png)
+
+-Requisitos versión 10: ![foto](http://grabilla.com/0510e-8efa6d86-e58f-4ef3-ae9a-b605febeb340.png)
+
+-Requisitos versión 12: ![foto]()
+
+-Requisitos versión 14: ![foto]()
+
