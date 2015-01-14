@@ -51,3 +51,12 @@ MAMP es el sistema análogo que corre bajo ambiente Macintosh
 -Requisitos versión 12: ![foto](http://grabilla.com/0510e-2fd33657-7352-4a10-9ac2-be459ba0113f.png)
 
 -Requisitos versión 14: ![foto](http://grabilla.com/0510e-2fe18ebb-73b4-4c9e-b7f3-0f7b41d7c71a.png)
+
+|          | Version 19 | Version 10 | Version 12 | Version 14 |
+|----------|:----------:|:----------:|:----------:|:----------:|
+| CPU      | 700mhz x86 |  1Ghz x86  |    1 Ghz   |    1 ghz   |
+| RAM      |   384 mb   |    1 gb    |    1 gb    |   512 mb   |
+| D.D      |    8 Gb    |    15 Gb   |            |    10 Gb   |
+| T.GRAF   |  1024*768  |   800*600  |            |  1024*768  |
+| LECTOR   |            |            |            |            |
+| INTERNET |    util    |    util    |    util    |    util    |
