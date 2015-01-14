@@ -8,7 +8,7 @@
 
 ____
 
-**1. ¿Qué es apache, mysql, php?**
+### **1. ¿Qué es apache, mysql, php?**
 
 _Apache_ es el Servidor Web más utilizado, líder con el mayor número de instalaciones a nivel mundial muy por delante de otras soluciones como el IIS (Internet Information Server) de Microsoft. Apache es un proyecto de código abierto y uso gratuito, multiplataforma (hay versiones para todos los sistemas operativos más importantes), muy robusto y que destaca por su seguridad y rendimiento. Es el encargado de aceptar las peticiones de páginas (o recursos en general) que provienen de los visitantes que acceden a nuestro sitio web y gestionar su entrega o denegación, de acuerdo a las políticas de seguridad establecidas.
 
@@ -20,7 +20,7 @@ Se utiliza para generar páginas web dinámicas. Recordar que llamamos página e
 
  
 
-**2. ¿Qué es lamp, wamp, mamp?**
+### **2. ¿Qué es lamp, wamp, mamp?**
 
 WAMP es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
 
@@ -38,11 +38,11 @@ LAMP es el sistema análogo que corre bajo ambiente Linux
 
 MAMP es el sistema análogo que corre bajo ambiente Macintosh
 
-**3. Enumera lenguajes de programación para desarrollar webs**
+### **3. Enumera lenguajes de programación para desarrollar webs**
 
 -Python, Perl, Php, Html, Javascript, Asp, Asp.net
 
-**4. Requisitos mínimos de un ordenador para instalar Ubuntu Server, versiones 9, 10, 12, 14**
+### **4. Requisitos mínimos de un ordenador para instalar Ubuntu Server, versiones 9, 10, 12, 14**
 
 -Requisitos versión 9: ![foto](http://grabilla.com/0510e-c7850b11-2038-4d61-8bcb-5f80e3e5ac14.png)
 
