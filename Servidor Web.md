@@ -1,10 +1,10 @@
-### **1. [¿Qué es apache, mysql, php?]()**
+### **1. [¿Qué es apache, mysql, php?](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Servidor-Web#1-qu%C3%A9-es-apache-mysql-php-1)**
 
-### **2. [¿Qué es lamp, wamp, mamp?]()**
+### **2. [¿Qué es lamp, wamp, mamp?](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Servidor-Web#2-qu%C3%A9-es-lamp-wamp-mamp-1)**
 
-### **3. [Enumera lenguajes de programación para desarrollar webs]()**
+### **3. [Enumera lenguajes de programación para desarrollar webs](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Servidor-Web#3-enumera-lenguajes-de-programaci%C3%B3n-para-desarrollar-webs-1)**
 
-### **4. [Requisitos mínimos de un ordenador para instalar Ubuntu Server, versiones 9, 10, 12, 14]()**
+### **4. [Requisitos mínimos de un ordenador para instalar Ubuntu Server, versiones 9, 10, 12, 14](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Servidor-Web#4-requisitos-m%C3%ADnimos-de-un-ordenador-para-instalar-ubuntu-server-versiones-9-10-12-14-1)**
 
 ____
 
