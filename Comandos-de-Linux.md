@@ -1,4 +1,4 @@
-<tt>'''bash  <\tt>
+'''bash    
 $ sudo  
 $ apt-get update  
 $ apt-get upgrade  
