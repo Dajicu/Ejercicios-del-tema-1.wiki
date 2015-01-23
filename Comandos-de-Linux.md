@@ -19,10 +19,11 @@ $ sudo apt-get install mysql-server php5-mysql     #Instala MySql
    $ mysql -u root -p  
 $ sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt   #Instala PHP5   
    $ sudo service apache2 restart  
-$ sudo apt-get install phpmyadmin  
-   # Elegir configuración de Apache  
-   # SI para dbconfig-common e INTRO para el resto
-   $ sudo php5enmod mcrypt
+$ sudo apt-get install phpmyadmin    
+   # Elegir configuración de Apache    
+   # SI para dbconfig-common e INTRO para el resto  
+   $ sudo php5enmod mcrypt  
    $ sudo service apache2 restart  
+  
 
  
