@@ -1,4 +1,4 @@
-### 1. Instalar Apache  
+### 1.   
 ### 2. Instalar MySql  
 ### 3. Instalar vsftpd   
 ### 4. Instalar Openssh
