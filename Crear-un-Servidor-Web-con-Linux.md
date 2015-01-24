@@ -11,7 +11,9 @@ Una vez ya tenemos creada nuestra máquina virtual, en la que instalamos [Ubuntu
 Apache es un software de servidor web http de código abierto, gratuito y muy utilizado para plataformas UNIX. Su misión es atender a todas las peticiones que provienen de los visitantes que acceden a nuestro sitio web y gestionar su entrega o denegación, de acuerdo a las políticas de seguridad establecidas.  
 Para comenzar su instalación en nuestra máquina virtual, primero podemos tendremos que poner los siguientes comandos:  
 * Para ver si hay algo nuevo en los repositorios usaremos _Update_. ![Update](http://grabilla.com/05118-15c3fbac-d61f-4410-8923-3dfdd1d79229.png) 
-*  y después el _Upgrade_ para instalarlo.![Upgrade](http://grabilla.com/05118-e3f30af4-d1fb-438e-a672-59cfa6a41230.png)
+*  y después el _Upgrade_ para instalarlo.![Upgrade](http://grabilla.com/05118-e3f30af4-d1fb-438e-a672-59cfa6a41230.png)  
+* Y ya una vez hemos actualizado, nos disponemos a instalar Apache con el siguiente comando ![Apache2](http://grabilla.com/05118-cd2cdf00-7aaa-46fb-927e-549026fe816e.png)  
+Finalmente, para comprobar que apache se ha instalado correctamente en nuestro servidor, podemos ir a nuestro navegador, y en la barra de dirección ponemos la ip que tenemos en el servidor
 
 
 
