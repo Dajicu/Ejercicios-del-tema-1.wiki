@@ -1,5 +1,5 @@
 ### [1. Instalar Apache](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Crear-un-Servidor-Web-con-Linux#1-instalar-apache-1)
-### [Instalar MySql](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Crear-un-Servidor-Web-con-Linux#2-instalar-mysql-1) 
+### [2. Instalar MySql](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Crear-un-Servidor-Web-con-Linux#2-instalar-mysql-1) 
 ### 3. Instalar vsftpd   
 ### 4. Instalar Openssh
 ### 5. Instalar PHP5  
