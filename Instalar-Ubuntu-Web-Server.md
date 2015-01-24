@@ -54,3 +54,5 @@ Le decimos que nos instale el cargardor GRUB, cuando lo pregunte, le decimos que
 Aceptaremos en el siguiente paso, cuando nos indica que la instalación está completada y con esto arrancará nuestro servidor Ubuntu, pidiéndonos el usuario y la contraseña que le dimos pasos atrás.  
 
 Y a trabajar. ;)
+
+[Volver](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Instalar-Ubuntu-Web-Server)
