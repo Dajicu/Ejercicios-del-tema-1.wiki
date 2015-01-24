@@ -41,4 +41,6 @@ nos pedirá la contraseña del usuario root que configuramos anteriormente. Desp
    * _Disallow root login remotely? [Y/n]= ¿Prohibir el login remoto del root?_ **Y**
    * _Remove test database and access to it?[Y/n] ¿Quitar la base test y su acceso?_ **Y**  
    * _Reload privilege tables now? [Y/n]= ¿Re cargar los privilegios?_ **Y**
-* Y finalmente haremos una comprobación 
+* Y finalmente haremos una comprobación con ![comprobacion](http://grabilla.com/05118-a7bb5e6c-0b3b-4d12-a313-44fd5a8be1ff.png). Nos pedirá la constraseña que dimos a mysql y si todo ha ido bien, aparecerá algo así:  
+![mysql check](http://grabilla.com/05118-d440b028-0f7d-48b4-ad26-02c67cac43dc.png)  
+Finalmente, para salir de MySql, tecleamos **quit** y volveremos al servidor.
