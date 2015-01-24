@@ -30,4 +30,5 @@ Volviendo a la comprobación, pondremos en el navegador la ip que tenemos y nos 
 Una vez instalado _Apache_, instalaremos **MySql**, que es un sistema (gestor de bases de datos) que nos permite a través de una serie de sentencias, tener una información almacenada en una base de datos y recuperarla en el momento en el que la necesitemos de una forma eficiente y rápida.  
 Para instalarlo, iremos a nuestro servidor y le daremos la siguiente orden ![Install mysql](http://grabilla.com/05118-ac35443c-f54b-4fcd-9de9-1f2661bd71b8.png)   
 nos pedirá la contraseña de usuario y comenzará a instalar mysql en nuestro servidor.  
-Durante la instalación no hará una pregunta que responderemos SI y nos pedirá que creemos una contraseña para el usuario **root** ![contraseña root](http://grabilla.com/05118-9196e527-d893-4b1d-90df-906f6369e951.png) la introduciremos y aceptaremos
+Durante la instalación no hará una pregunta que responderemos SI y nos pedirá que creemos una contraseña para el usuario **root** ![contraseña root](http://grabilla.com/05118-9196e527-d893-4b1d-90df-906f6369e951.png)  la introducimos, aceptamos y en la siguiente pantalla nos volverá a pedir que creemos la contraseña para root.  
+![pwd root](http://grabilla.com/05118-8bfedcd0-43ca-45d8-a4a8-8ee4698fc4ba.png)
