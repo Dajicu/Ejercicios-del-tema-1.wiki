@@ -1,11 +1,12 @@
 ### 1. Instalar Apache  
 ### 2. Instalar MySql  
 ### 3. Instalar vsftpd   
-### 4. Instalar PHP5  
-### 5. Instalar phpMyAdmin  
+### 4. Instalar Openssh
+### 5. Instalar PHP5  
+### 6. Instalar phpMyAdmin  
 ---  
 
-Una vez ya tenemos creada nuestra máquina virtual, en la que instalamos [Ubuntu Web Server](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Instalar-Ubuntu-Web-Server), vamos a instalar un servidor LAMP, para lo que necesitaremos Apache, MySql, vsftpd, PHP5 y phpMyAdmin.  
+Una vez ya tenemos creada nuestra máquina virtual, en la que instalamos [Ubuntu Web Server](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Instalar-Ubuntu-Web-Server), vamos a instalar un servidor LAMP, para lo que necesitaremos Apache, MySql, vsftpd, openssh, PHP5 y phpMyAdmin.  
 
 ### 1. Instalar Apache  
 Apache es un software de servidor web http de código abierto, gratuito y muy utilizado para plataformas UNIX. Su misión es atender a todas las peticiones que provienen de los visitantes que acceden a nuestro sitio web y gestionar su entrega o denegación, de acuerdo a las políticas de seguridad establecidas.  
@@ -21,3 +22,5 @@ Es posible, que nuestra ip, comience por 10.x.x.x, si esto es así deberemos cam
 Veremos que lo tenemos conectado a NAT, y deberemos cambiarlo al adaptador de red que tengamos en nuestro ordenador, por ello, deberemos seleccionar la opción _Adaptador puente_ en el desplegable  
 ![Adaptador puente](http://grabilla.com/05118-751c71a7-ea67-4aaa-b4e4-5cccbcda61f2.png)  
 Una vez se ha cambiado, pulsamos aceptar y reiniciamos el servidor con ![reinicio](http://grabilla.com/05118-a9a9ce63-8150-441f-931c-df86f772a624.png) para que el servidor acepte el nuevo adaptador de red. Una vez reiniciado, volvemos a comprobar nuestra ip con **ifconfig** y en la información que nos muestra podemos comprobar que la ip que antes empezaba por 10.x.x.x ahora comienza por 192.168.x.x. 
+Volviendo a la comprobación, pondremos en el navegador la ip que tenemos y nos llevará a la página de comprobación de Apache, así que deberiamos ver algo así  
+![Apache it works](http://grabilla.com/05118-331e962c-a7f8-463f-9b60-1039421e46bc.png)
