@@ -33,4 +33,12 @@ nos pedirá la contraseña de usuario y comenzará a instalar mysql en nuestro s
 Durante la instalación no hará una pregunta que responderemos SI y nos pedirá que creemos una contraseña para el usuario **root** ![contraseña root](http://grabilla.com/05118-9196e527-d893-4b1d-90df-906f6369e951.png)  la introducimos, aceptamos y en la siguiente pantalla nos volverá a pedir que creemos la contraseña para root.  
 ![pwd root](http://grabilla.com/05118-8bfedcd0-43ca-45d8-a4a8-8ee4698fc4ba.png)  
 Y con esto, dejaremos que termine la instalación.  
-* Acto seguido, instalaremos las bases de datos de MySql con el siguiente comando ![mysql db](http://grabilla.com/05118-b26f76cb-1a96-4aa6-9ef6-dbc3c29ddad9.png)
+* Acto seguido, instalaremos las bases de datos de MySql con el siguiente comando ![mysql db](http://grabilla.com/05118-b26f76cb-1a96-4aa6-9ef6-dbc3c29ddad9.png)  
+* Aseguraremos nuestro mysql con ![Asegurar mysql](http://grabilla.com/05118-ee99a84d-6a7b-4ea8-9903-ad8c37a9ea03.png)  
+nos pedirá la contraseña del usuario root que configuramos anteriormente, nos indicará si queremos cambiar la contraseña para root y responderemos que NO (n). Después nos hará varias preguntas, donde tendremos que responder lo siguiente  
+* _Change the root password? [Y/n] = ¿Cambiar la contraseña root? [Y/n]_ **N** 
+* _Remove anonymous users? [Y/n] = ¿Quitar a los usuarios anónimos?_ **Y ** 
+* _Disallow root login remotely? [Y/n] = ¿Prohibir el login remoto del root?_ **Y **
+* _Remove test database and access to it? [Y/n] ¿Quitar la base test y su acceso?_ **Y**  
+* _Reload privilege tables now? [Y/n] = ¿Re cargar los privilegios?_ **Y**
+* Y finalmente haremos una comprobación 
