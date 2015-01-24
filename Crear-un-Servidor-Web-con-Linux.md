@@ -19,9 +19,5 @@ Finalmente, para comprobar que apache se ha instalado correctamente en nuestro s
 Es posible, que nuestra ip, comience por 10.x.x.x, si esto es así deberemos cambiar el adaptador de red que tenemos en nuestra máquina virtual (Virtual Box en este caso) e ir a CONFIGURACIÓN y seleccionar RED  
 ![configuracion red](http://grabilla.com/05118-cd985cb9-1a1a-4001-b6df-7944b41843e4.png)  
 Veremos que lo tenemos conectado a NAT, y deberemos cambiarlo al adaptador de red que tengamos en nuestro ordenador, por ello, deberemos seleccionar la opción _Adaptador puente_ en el desplegable  
-![Adaptador puente](http://grabilla.com/05118-751c71a7-ea67-4aaa-b4e4-5cccbcda61f2.png)
-
-
-
-
-  
+![Adaptador puente](http://grabilla.com/05118-751c71a7-ea67-4aaa-b4e4-5cccbcda61f2.png)  
+Una vez se ha cambiado, pulsamos aceptar y reiniciamos el servidor con ![reinicio](http://grabilla.com/05118-a9a9ce63-8150-441f-931c-df86f772a624.png) para que el servidor acepte el nuevo adaptador de red. Una vez reiniciado, volvemos a comprobar nuestra ip con **ifconfig** y en la información que nos muestra podemos comprobar que la ip que antes empezaba por 10.x.x.x ahora comienza por 192.168.x.x. 
