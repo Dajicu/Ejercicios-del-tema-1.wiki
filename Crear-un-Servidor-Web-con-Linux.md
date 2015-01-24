@@ -5,6 +5,14 @@
 ### 5. Instalar phpMyAdmin  
 ---  
 
-Una vez ya tenemos creada nuestra máquina virtual, en la que instalamos [Ubuntu Web Server](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Instalar-Ubuntu-Web-Server), vamos a instalar un servidor LAMP, para lo que necesitaremos Apache, MySql, vsftpd, PHP5 y phpMyAdmin.
+Una vez ya tenemos creada nuestra máquina virtual, en la que instalamos [Ubuntu Web Server](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Instalar-Ubuntu-Web-Server), vamos a instalar un servidor LAMP, para lo que necesitaremos Apache, MySql, vsftpd, PHP5 y phpMyAdmin.  
+
+### 1. Instalar Apache  
+Apache es un software de servidor web http de código abierto, gratuito y muy utilizado para plataformas UNIX. Su misión es atender a todas las peticiones que provienen de los visitantes que acceden a nuestro sitio web y gestionar su entrega o denegación, de acuerdo a las políticas de seguridad establecidas.  
+Para comenzar su instalación en nuestra máquina virtual, primero podemos tendremos que poner los siguientes comandos:  
+* Para ver si hay algo nuevo en los repositorios usaremos ![Update](http://grabilla.com/05118-15c3fbac-d61f-4410-8923-3dfdd1d79229.png) 
+
+
+
 
   
