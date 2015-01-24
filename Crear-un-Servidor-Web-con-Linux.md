@@ -14,7 +14,12 @@ Para comenzar su instalación en nuestra máquina virtual, primero podemos tendr
 *  y después el _Upgrade_ para instalarlo.![Upgrade](http://grabilla.com/05118-e3f30af4-d1fb-438e-a672-59cfa6a41230.png)  
 * Y ya una vez hemos actualizado, nos disponemos a instalar Apache con el siguiente comando ![Apache2](http://grabilla.com/05118-cd2cdf00-7aaa-46fb-927e-549026fe816e.png)  
 Finalmente, para comprobar que apache se ha instalado correctamente en nuestro servidor, podemos ir a nuestro navegador, y en la barra de dirección ponemos la ip que tenemos en el servidor. Para ver la ip que tenemos asignada, pondremos lo siguiente ![ifconfig](http://grabilla.com/05118-adff08a9-e6b3-4e7c-a4f1-cf0c1ab42f7f.png) y nos aparecerá la configuración ip de nuestro servidor, algo así  
-![configuración ip](http://grabilla.com/05118-20001733-d72a-4166-b479-c620721f61ca.png)
+![configuración ip](http://grabilla.com/05118-20001733-d72a-4166-b479-c620721f61ca.png)  
+
+Es posible, que nuestra ip, comience por 10.x.x.x, si esto es así deberemos cambiar el adaptador de red que tenemos en nuestra máquina virtual (Virtual Box en este caso) e ir a CONFIGURACIÓN y seleccionar RED  
+![configuracion red](http://grabilla.com/05118-cd985cb9-1a1a-4001-b6df-7944b41843e4.png)  
+Veremos que lo tenemos conectado a NAT, y deberemos cambiarlo al adaptador de red que tengamos en nuestro ordenador, por ello, deberemos seleccionar la opción _Adaptador puente_ en el desplegable  
+![Adaptador puente](http://grabilla.com/05118-751c71a7-ea67-4aaa-b4e4-5cccbcda61f2.png)
 
 
 
