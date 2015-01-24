@@ -24,6 +24,7 @@ Veremos que lo tenemos conectado a NAT, y deberemos cambiarlo al adaptador de re
 Una vez se ha cambiado, pulsamos aceptar y reiniciamos el servidor con ![reinicio](http://grabilla.com/05118-a9a9ce63-8150-441f-931c-df86f772a624.png) para que el servidor acepte el nuevo adaptador de red. Una vez reiniciado, volvemos a comprobar nuestra ip con **ifconfig** y en la información que nos muestra podemos comprobar que la ip que antes empezaba por 10.x.x.x ahora comienza por 192.168.x.x. 
 Volviendo a la comprobación, pondremos en el navegador la ip que tenemos y nos llevará a la página de comprobación de Apache, así que deberiamos ver algo así  
 ![Apache it works](http://grabilla.com/05118-331e962c-a7f8-463f-9b60-1039421e46bc.png)  
+[Volver](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/Crear-un-Servidor-Web-con-Linux) 
 
 ### 2. Instalar MySql  
 
