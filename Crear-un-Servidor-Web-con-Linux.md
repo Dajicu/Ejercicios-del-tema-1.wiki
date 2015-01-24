@@ -23,4 +23,9 @@ Veremos que lo tenemos conectado a NAT, y deberemos cambiarlo al adaptador de re
 ![Adaptador puente](http://grabilla.com/05118-751c71a7-ea67-4aaa-b4e4-5cccbcda61f2.png)  
 Una vez se ha cambiado, pulsamos aceptar y reiniciamos el servidor con ![reinicio](http://grabilla.com/05118-a9a9ce63-8150-441f-931c-df86f772a624.png) para que el servidor acepte el nuevo adaptador de red. Una vez reiniciado, volvemos a comprobar nuestra ip con **ifconfig** y en la información que nos muestra podemos comprobar que la ip que antes empezaba por 10.x.x.x ahora comienza por 192.168.x.x. 
 Volviendo a la comprobación, pondremos en el navegador la ip que tenemos y nos llevará a la página de comprobación de Apache, así que deberiamos ver algo así  
-![Apache it works](http://grabilla.com/05118-331e962c-a7f8-463f-9b60-1039421e46bc.png)
+![Apache it works](http://grabilla.com/05118-331e962c-a7f8-463f-9b60-1039421e46bc.png)  
+
+### 2. Instalar MySql  
+
+Una vez instalado _Apache_, instalaremos **MySql**, que es un sistema (gestor de bases de datos) que nos permite a través de una serie de sentencias, tener una información almacenada en una base de datos y recuperarla en el momento en el que la necesitemos de una forma eficiente y rápida.  
+Para instalarlo, iremos a nuestro servidor y le daremos la siguiente orden ![Install mysql](http://grabilla.com/05118-ac35443c-f54b-4fcd-9de9-1f2661bd71b8.png)
