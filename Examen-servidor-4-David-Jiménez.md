@@ -46,7 +46,11 @@ Para comprobar que esta todo correcto, ponemos ifconfig en el servidor para ver 
 7* Instalar phpMyAdmin  
 * $sudo apt-get install phpmyadmin  
    * Nos pedirá para que queremos configurarlo y le diremos que para Apache2, luego nos preguntará si queremos configurar la base de datos con dbconfig y le decimos que SI, le ponemos unas contraseñas y ya lo habremos instalado.  
-   * Finalmente, para activar el módulo ponemos $sudo php5enmod mcrypt y después reiniciamos apache2 (otra vez)
+   * Finalmente, para activar el módulo ponemos $sudo php5enmod mcrypt y después reiniciamos apache2 (otra vez)  
+
+8* Instalar Wordpress  
+* Para ello debemos descargarnos una versión de wordpress y subirlo via ftp (filezilla) a una carpeta que crearemos en /home/servidor-4 (en mi caso) con el nombre wordpress. Lo localizaremos en nuestra parte y la arrastraremos hasta la parte del servidor donde hemos creado el directorio wordpress. Se hace esto, por que no podemos copiarla directamente en /var/www/html, así que una vez lo tenemos en nuestra carpeta, debemos copiarlo a su nueva ubicación con la siguiente orden (desde /home/servidor-4) $sudo cp wordpress -r /var/www/html/  
+
   
   
  
