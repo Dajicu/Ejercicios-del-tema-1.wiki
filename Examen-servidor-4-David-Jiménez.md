@@ -54,7 +54,7 @@ Una vez hemos hecho esto, debemos crear en phpmyadmin una base de datos para wor
 
 
 ### Puedes verlo más detallado en   
-[Mi Github](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#1-instalar-apache-1) 
+[Mi Github](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux) 
 
   
   
