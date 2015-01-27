@@ -49,11 +49,12 @@ Para comprobar que esta todo correcto, ponemos ifconfig en el servidor para ver 
    * Finalmente, para activar el módulo ponemos $sudo php5enmod mcrypt y después reiniciamos apache2 (otra vez)  
 
 8* Instalar Wordpress  
-* Para ello debemos descargarnos una versión de wordpress y subirlo via ftp (filezilla) a una carpeta que crearemos en /home/servidor-4 (en mi caso) con el nombre wordpress. Lo localizaremos en nuestra parte y la arrastraremos hasta la parte del servidor donde hemos creado el directorio wordpress. Se hace esto, por que no podemos copiarla directamente en /var/www/html, así que una vez lo tenemos en nuestra carpeta, debemos copiarlo a su nueva ubicación con la siguiente orden (desde /home/servidor-4) $sudo cp wordpress -r /var/www/html/ 
+* Para ello debemos descargarnos una versión de wordpress y subirlo via ftp (filezilla) a una carpeta que crearemos en /home/servidor-4 (en mi caso) con el nombre wordpress. Lo localizaremos en nuestra parte y la arrastraremos hasta la parte del servidor donde hemos creado el directorio wordpress. Se hace esto, por que no podemos copiarla directamente en /var/www/html, así que una vez lo tenemos en nuestra carpeta, debemos copiarlo a su nueva ubicación con la siguiente orden (desde /home/servidor-4) $sudo cp wordpress -r /var/www/html/  
+Una vez hemos hecho esto, debemos crear en phpmyadmin una base de datos para wordpress y configurar el cotejamiento para españa (utf-8 spanish). Vamos al navegador y ponemos la ipdelservidor/wordpress y es posible que tengamos que modificar el fichero wp-config.php con un texto que podemos copiar a mano o bien copiar el texto (CTRL-C) y con el putty (conexion ssh) lo copiamos. Finalmente, nos pedirá unos datos y podremos acceder a wordpress.
 
 
-### Puedes verlo más detallado en ###  
-[detallado](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#1-instalar-apache-1) 
+### Puedes verlo más detallado en   
+[Mi Github](https://github.com/Dajicu/Ejercicios-del-tema-1/wiki/2.-Crear-un-Servidor-Web-con-Linux#1-instalar-apache-1) 
 
   
   
